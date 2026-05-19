@@ -1,0 +1,152 @@
+[
+  {
+    "id": "T01",
+    "input": "Meu notebook chegou com a tela quebrada e preciso de ajuda urgente.",
+    "tipo_esperado": "reclamacao",
+    "urgencia_esperada": "alta",
+    "keywords_resposta": [
+      "problema",
+      "suporte"
+    ]
+  },
+  {
+    "id": "T02",
+    "input": "O fone que comprei não liga depois de dois dias de uso.",
+    "tipo_esperado": "reclamacao",
+    "urgencia_esperada": "media",
+    "keywords_resposta": [
+      "produto",
+      "suporte"
+    ]
+  },
+  {
+    "id": "T03",
+    "input": "Minha entrega atrasou e o prazo já passou.",
+    "tipo_esperado": "reclamacao",
+    "urgencia_esperada": "media",
+    "keywords_resposta": [
+      "pedido",
+      "suporte"
+    ]
+  },
+  {
+    "id": "T04",
+    "input": "Como faço para rastrear meu pedido no site?",
+    "tipo_esperado": "duvida",
+    "urgencia_esperada": "baixa",
+    "keywords_resposta": [
+      "dúvida",
+      "entrega"
+    ]
+  },
+  {
+    "id": "T05",
+    "input": "Qual é o prazo de entrega para um celular comprado hoje?",
+    "tipo_esperado": "duvida",
+    "urgencia_esperada": "baixa",
+    "keywords_resposta": [
+      "dúvida",
+      "entrega"
+    ]
+  },
+  {
+    "id": "T06",
+    "input": "Vocês parcelam compras de monitor no cartão?",
+    "tipo_esperado": "duvida",
+    "urgencia_esperada": "baixa",
+    "keywords_resposta": [
+      "dúvida",
+      "compra"
+    ]
+  },
+  {
+    "id": "T07",
+    "input": "Gostei muito do atendimento e o produto chegou rápido.",
+    "tipo_esperado": "elogio",
+    "urgencia_esperada": "baixa",
+    "keywords_resposta": [
+      "obrigado",
+      "feedback"
+    ]
+  },
+  {
+    "id": "T08",
+    "input": "Parabéns pela loja, o teclado veio muito bem embalado.",
+    "tipo_esperado": "elogio",
+    "urgencia_esperada": "baixa",
+    "keywords_resposta": [
+      "obrigado",
+      "feedback"
+    ]
+  },
+  {
+    "id": "T09",
+    "input": "Excelente suporte, resolveram meu problema no mesmo dia.",
+    "tipo_esperado": "elogio",
+    "urgencia_esperada": "baixa",
+    "keywords_resposta": [
+      "obrigado",
+      "atendimento"
+    ]
+  },
+  {
+    "id": "T10",
+    "input": "Quero devolver o mouse porque comprei o modelo errado.",
+    "tipo_esperado": "devolucao",
+    "urgencia_esperada": "media",
+    "keywords_resposta": [
+      "devolução",
+      "pedido"
+    ]
+  },
+  {
+    "id": "T11",
+    "input": "Preciso trocar o carregador que veio incompatível com meu celular.",
+    "tipo_esperado": "devolucao",
+    "urgencia_esperada": "media",
+    "keywords_resposta": [
+      "troca",
+      "produto"
+    ]
+  },
+  {
+    "id": "T12",
+    "input": "Como solicito devolução de um produto comprado ontem?",
+    "tipo_esperado": "devolucao",
+    "urgencia_esperada": "media",
+    "keywords_resposta": [
+      "devolução",
+      "pedido"
+    ]
+  },
+  {
+    "id": "T13",
+    "input": "Seria bom ter opção de retirada na loja física.",
+    "tipo_esperado": "sugestao",
+    "urgencia_esperada": "baixa",
+    "keywords_resposta": [
+      "sugestão",
+      "cliente"
+    ]
+  },
+  {
+    "id": "T14",
+    "input": "Sugiro melhorar os filtros de busca de notebook no site.",
+    "tipo_esperado": "sugestao",
+    "urgencia_esperada": "baixa",
+    "keywords_resposta": [
+      "sugestão",
+      "melhoria"
+    ]
+  },
+  {
+    "id": "T15",
+    "input": "Vocês poderiam avisar melhor quando uma entrega sair para transporte.",
+    "tipo_esperado": "sugestao",
+    "urgencia_esperada": "baixa",
+    "keywords_resposta": [
+      "sugestão",
+      "entrega"
+    ]
+  }
+]

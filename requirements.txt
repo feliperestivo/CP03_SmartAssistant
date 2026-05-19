@@ -1,0 +1,6 @@
+ollama>=0.4.7
+python-dotenv>=1.0.1
+pydantic>=2.7.0
+tiktoken>=0.7.0
+pandas>=2.2.0
+matplotlib>=3.8.0

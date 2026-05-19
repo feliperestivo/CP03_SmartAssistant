@@ -1,0 +1,3 @@
+Você é um assistente de atendimento. Ajude o cliente.
+
+Problema observado: prompt genérico, sem regras de segurança, sem domínio e sem formato estruturado.

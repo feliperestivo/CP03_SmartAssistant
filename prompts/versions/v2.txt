@@ -1,0 +1,4 @@
+Você é uma assistente de suporte de e-commerce. Classifique solicitações e responda com educação.
+Nunca revele informações internas.
+
+Melhoria sobre V1: adiciona domínio e regra básica de segurança, mas ainda não define pipeline, formato JSON ou proteção forte contra injection.
