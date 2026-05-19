@@ -3,7 +3,7 @@
 ## Integrantes
 
 - Felipe Restivo - RM570712
-- Rodger RIos - RM571438
+- Rodger Rios - RM571438
 - Maykon Lima - RM574022
 - Gabriel Zappelloni - RM572060
 - Kenichi Yamamoto - RM569815
